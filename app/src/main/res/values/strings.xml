@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">K23411TEApp</string>
+    <string name="str_university">University of Economics and Laws</string>
+    <string name="str_your_major">Show your major</string>
+    <string name="str_my_major">Data Science</string>
+    <string name="str_login_system">LOGIN SYSTEM</string>
+    <string name="str_username">"Username: "</string>
+    <string name="str_hint_username">Enter your username here</string>
+    <string name="str_password">"Password: "</string>
+    <string name="str_hint_password">Enter your password here</string>
+    <string name="str_login">Login</string>
+    <string name="str_exit">Exit</string>
+    <string name="str_login_sucessfull">LOGIN SUCESSFULL!</string>
+    <string name="str_login_failed">LOGIN FAILED!</string>
+    <string name="str_mc">MC</string>
+    <string name="str_mr">MR</string>
+    <string name="str_mplus">M+</string>
+    <string name="str_mminus">M-</string>
+    <string name="str_ms">MS</string>
+    <string name="str_m">M</string>
+    <string name="str_open_calculator_app" />
+    <string name="str_save_login_infor">Save login information</string>
+    <string name="str_login_role">Login Role</string>
+    <string name="str_role_admin">Administrator</string>
+    <string name="str_role_employee">Employee</string>
+    <string name="str_confirm_exit_title">Exit Confirmation</string>
+    <string name="str_confirm_exit_text">Are you sure you want to exit?</string>
+
+
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">K23411TEApp</string>
+    <string name="str_university">Université</string>
+    <string name="str_your_major">Afficher votre spécialité</string>
+    <string name="str_my_major">Science des données</string>
+</resources>
